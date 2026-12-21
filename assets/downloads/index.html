@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Downloads | Our Stuff</title>
+  <style>
+    :root { color: #1d2d34; background: #f6f7f5; font: 1rem/1.5 system-ui, sans-serif; }
+    main { max-width: 38rem; margin: 0 auto; padding: clamp(1.25rem, 5vw, 3rem); }
+    a { color: #1b5368; }
+    a:focus-visible { outline: 3px solid #1b5368; outline-offset: 4px; }
+    h1 { margin: 1.25rem 0 .75rem; font: bold clamp(2rem, 7vw, 3rem)/1.1 Georgia, serif; }
+    h2 { margin: 0; font-size: 1.125rem; }
+    section { background: white; border: 1px solid #b7c2c1; border-top: 4px solid #466d63; padding: 1.25rem; }
+    p { margin: .6rem 0 0; }
+    .editions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.125rem 0; }
+    .edition { display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box;
+      border: 1px solid #42666e; border-radius: .4rem; padding: .5rem .85rem; font-weight: 650; }
+    .edition:hover { background: #e8f1ef; }
+    .page-range { white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="/">Back to Our Stuff</a>
+    <h1>Downloads</h1>
+    <section aria-labelledby="weeksheet">
+      <h2 id="weeksheet">MBSL Weeksheet</h2>
+      <p>A foldable weekly planner for Mind, Body, Spirit, and Life. Each PDF includes a blank sheet and a filled example.</p>
+      <div class="editions">
+        <a class="edition" href="mbsl-weeksheet-color-v1.pdf" download>Color PDF</a>
+        <a class="edition" href="mbsl-weeksheet-black-and-white-v1.pdf" download>Black-and-white PDF</a>
+      </div>
+      <p>Print pages <span class="page-range">1–2</span> for the blank sheet or <span class="page-range">3–4</span> for the example. Use US Letter at 100%, double-sided, and flip on the long edge.</p>
+    </section>
+  </main>
+</body>
+</html>

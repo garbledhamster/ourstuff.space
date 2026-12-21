@@ -11469,6 +11469,8 @@ function sidebarHtml(_compendium) {
           <button class="sidebar-text-link" data-action="open-gallery" type="button">Gallery</button>
           <span aria-hidden="true">/</span>
           <a class="sidebar-text-link" href="${escapeHtml(mapsUrl())}">Maps</a>
+          <span aria-hidden="true">/</span>
+          <a class="sidebar-text-link" href="/assets/downloads/index.html">Downloads</a>
         </div>
         <div class="sidebar-footer-links sidebar-maps-links">
           ${mapsProfileViews.map((view) => `
