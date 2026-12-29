@@ -18,6 +18,25 @@
       border: 1px solid #42666e; border-radius: .4rem; padding: .5rem .85rem; font-weight: 650; }
     .edition:hover { background: #e8f1ef; }
     .page-range { white-space: nowrap; }
+    .guide { margin-top: 1.25rem; }
+    h3 { margin: 1.4rem 0 .4rem; font-size: 1rem; }
+    figure { margin: .85rem 0 0; }
+    figcaption { margin-bottom: .35rem; font-weight: 650; }
+    .day-example { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr)); gap: .4rem; }
+    .period { border: 1px solid #b7c2c1; }
+    .period h4 { margin: 0; padding: .25rem .4rem; text-align: center; font-size: .875rem; }
+    .hours { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); font-size: .75rem; text-align: center; }
+    .hours span { min-height: 2.25rem; border-top: 1px solid #b7c2c1; border-inline-end: 1px solid #b7c2c1; }
+    .hours span:last-child { border-inline-end: 0; }
+    .hours b { display: block; background: #e8f1ef; }
+    .period p { border-top: 1px solid #b7c2c1; margin: 0; padding: .4rem; min-height: 1.5rem; font-size: .875rem; }
+    .dot-grid { background: white radial-gradient(circle, #9aa9a5 1px, transparent 1.2px) 0 0 / 12px 12px;
+      border: 1px solid #b7c2c1; display: flex; flex-wrap: wrap; gap: 1rem; align-items: start; padding: .85rem; }
+    .log-entry { background: #fff; padding: .3rem .45rem; }
+    .log-entry p { margin: 0; font-weight: 650; }
+    .log-entry ul { margin: .3rem 0 0; padding-inline-start: 1.2rem; }
+    .project-card { max-width: 11rem; background: #1d2d34; color: #fff; padding: .6rem .75rem; }
+    .project-card small { display: block; }
   </style>
 </head>
 <body>
@@ -32,6 +51,56 @@
         <a class="edition" href="mbsl-weeksheet-black-and-white-v1.pdf" download>Black-and-white PDF</a>
       </div>
       <p>Print pages <span class="page-range">1–2</span> for the blank sheet or <span class="page-range">3–4</span> for the example. Use US Letter at 100%, double-sided, and flip on the long edge.</p>
+    </section>
+    <section class="guide" aria-labelledby="how-i-use-it">
+      <h2 id="how-i-use-it">How I use my Weeksheet</h2>
+      <h3>Front · Mark the hour and write a short note</h3>
+      <p>I put a mark in the numbered box for the hour I want to record. Then I write a few words in the space below for that part of the day. On Monday, I marked 8 for a morning visit and 18 for an evening outing at 6 p.m.</p>
+      <figure>
+        <figcaption>Monday on my 24-box layout</figcaption>
+        <div class="day-example">
+          <div class="period">
+            <h4>AM</h4>
+            <div class="hours" aria-hidden="true">
+              <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span><b>8<br>✓</b></span>
+            </div>
+            <p>8 a.m. · Visit</p>
+          </div>
+          <div class="period">
+            <h4>Noon</h4>
+            <div class="hours" aria-hidden="true">
+              <span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span>
+            </div>
+            <p></p>
+          </div>
+          <div class="period">
+            <h4>PM</h4>
+            <div class="hours" aria-hidden="true">
+              <span>17</span><span><b>18<br>✓</b></span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span>
+            </div>
+            <p>6 p.m. · Outing</p>
+          </div>
+        </div>
+      </figure>
+      <p>On the printable editions above, you can write the time beside each note in the AM, Midday, or PM space.</p>
+      <h3>Back · Keep a dated log on the dot grid</h3>
+      <p>I write the date and add a few bullets about what I did or want to remember. I also paste in small things from the day, like a business card I made. The open grid gives me room for the next entry.</p>
+      <figure>
+        <figcaption>A dated entry and a project card</figcaption>
+        <div class="dot-grid">
+          <div class="log-entry">
+            <p>Dec 28</p>
+            <ul>
+              <li>Worked on a notes app</li>
+              <li>Made business cards</li>
+            </ul>
+          </div>
+          <div class="project-card">
+            <strong>Business card</strong>
+            <small>Sample from a project</small>
+          </div>
+        </div>
+      </figure>
     </section>
   </main>
 </body>

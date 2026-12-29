@@ -1,5 +1,5 @@
 const PREFIX = "our-stuff-downloads-";
-const CACHE = PREFIX + "v1";
+const CACHE = PREFIX + "v2";
 const assets = ["index.html", "mbsl-weeksheet-color-v1.pdf", "mbsl-weeksheet-black-and-white-v1.pdf"]
   .map((file) => new URL(file, self.location.href).href);
 
